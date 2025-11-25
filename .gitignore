@@ -1,0 +1,61 @@
+# Build artifacts
+bin/
+obj/
+
+# Rider
+.idea/
+*.sln.iml
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Publish
+publish/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+
+# ASP.NET
+appsettings.*.json
+appsettings.Local.json
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local secrets
+.env
+secrets.json
+
+# Test result
+TestResults/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# dotnet tool manifest
+.dotnet-tools.json
+
+# Azure Pipelines
+.azure-pipelines/
+
+# User-specific files
+*.dbmdl
+
+# SQL Server LocalDB files
+*.mdf
+*.ldf
