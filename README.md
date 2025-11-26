@@ -1,7 +1,5 @@
 # Projeto Teste Dev 3.0
 
-**Candidato:** Rodrigo Ribeiro Takahashi  
-**Email:** rodrigortak@gmail.com
 
 Resumo
 ------
@@ -31,6 +29,6 @@ No terminal, dentro da pasta do projeto:
 
 Contato
 -------
-Rodrigo Ribeiro Takahashi
+
 rodrigortak@gmail.com
 
